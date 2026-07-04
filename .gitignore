@@ -1,0 +1,152 @@
+# ============================================================
+#  Food Delivery App — Root .gitignore
+# ============================================================
+
+# ------------------------------------------------------------
+# 1. Dependencies  (never commit node_modules)
+# ------------------------------------------------------------
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# ------------------------------------------------------------
+# 2. Environment Variables  (contains secrets / API keys)
+# ------------------------------------------------------------
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env.*.local
+
+# ------------------------------------------------------------
+# 3. Build / Dist Outputs
+# ------------------------------------------------------------
+dist/
+build/
+out/
+.output/
+.vercel/
+.netlify/
+
+# ------------------------------------------------------------
+# 4. React Router / Vite cache & generated files
+# ------------------------------------------------------------
+.react-router/
+.vite/
+vite.config.js.timestamp-*
+
+# ------------------------------------------------------------
+# 5. Logs
+# ------------------------------------------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ------------------------------------------------------------
+# 6. Runtime / Process files
+# ------------------------------------------------------------
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ------------------------------------------------------------
+# 7. Backend — Uploaded files (user-generated content)
+# ------------------------------------------------------------
+Backend/uploads/
+
+# ------------------------------------------------------------
+# 8. Coverage & Testing
+# ------------------------------------------------------------
+coverage/
+*.lcov
+.nyc_output/
+lib-cov/
+
+# ------------------------------------------------------------
+# 9. Optional / Package manager lock files (keep package-lock)
+# ------------------------------------------------------------
+# Uncomment below if you prefer to ignore lock files:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ------------------------------------------------------------
+# 10. TypeScript build info
+# ------------------------------------------------------------
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# ------------------------------------------------------------
+# 11. OS-generated files
+# ------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+
+# ------------------------------------------------------------
+# 12. Editor & IDE configs
+# ------------------------------------------------------------
+# VS Code (keep shared settings but ignore personal/local)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# JetBrains (WebStorm, IntelliJ, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+.#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ------------------------------------------------------------
+# 13. Docker (local compose overrides with secrets)
+# ------------------------------------------------------------
+docker-compose.override.yml
+docker-compose.local.yml
+
+# ------------------------------------------------------------
+# 14. Misc
+# ------------------------------------------------------------
+*.bak
+*.tmp
+*.temp
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
